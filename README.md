@@ -1,2 +1,2 @@
-# News-
-This is basically a agentic ai created web app with many modification. Its a really basic project as its my first project. This shows the top headlines from all the top leading newspapers of India.
+# News
+This is my first web application, built using agentic AI with multiple custom modifications. It delivers the latest top headlines from leading newspapers across India in a simple and efficient interface
